@@ -1,0 +1,26 @@
+# Betriebssystem / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Lokale Claude-Einstellungen (persönlich, nicht teilen)
+.claude/settings.local.json
+
+# Secrets
+.env
+.env.*
+*.key
+*.pem
+credentials*.json
+
+# Pakete und Exporte (werden aus dem Repo gebaut, nicht eingecheckt)
+*.zip
+*.skill
+dist/
+
+# Kundenrohdaten gehören nie ins Repo
+exports/
+data/
+*.csv
+*.xlsx
