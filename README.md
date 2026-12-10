@@ -6,18 +6,19 @@ Claude Skills für SEO und GEO von [The Boutique Agency](https://www.the-boutiqu
 
 ## Skills
 
-| Skill | Wofür | Version |
-|---|---|---|
-| [`tba-seo-carousel-markup`](skills/tba-seo-carousel-markup) | Prüft Übersichtsseiten gegen Googles Anforderungen für „Karussells mit strukturierten Daten (Beta)“ und erzeugt `ItemList`-JSON-LD (Product, Event, LocalBusiness) – streng nach Google-Doku, ohne erfundene Werte. | 1.1.2 |
+| Skill | Wofür | Version | Download |
+|---|---|---|---|
+| [`tba-seo-carousel-markup`](skills/tba-seo-carousel-markup) | Prüft Übersichtsseiten gegen Googles Anforderungen für „Karussells mit strukturierten Daten (Beta)“ und erzeugt `ItemList`-JSON-LD (Product, Event, LocalBusiness) – streng nach Google-Doku, ohne erfundene Werte. | 1.1.2 | [`.skill`](https://github.com/The-Boutique-Agency/tba-seo-skills/releases/download/tba-seo-carousel-markup-v1.1.2/tba-seo-carousel-markup.skill) |
 
 ## Installation
 
 ### Claude (Web, Desktop)
 
-1. Skill-Ordner herunterladen, z. B. `skills/tba-seo-carousel-markup`.
-2. Den Ordner als ZIP packen – `SKILL.md` muss im obersten Ordner des ZIPs liegen.
-3. In Claude unter *Einstellungen → Capabilities → Skills* hochladen.
-4. Aufruf über den Skill-Namen, z. B. `/tba-seo-carousel-markup`.
+1. Die `.skill`-Datei des Skills herunterladen – Link in der Spalte „Download“ oben oder unter [Releases](../../releases).
+2. In Claude unter *Einstellungen → Capabilities → Skills* hochladen.
+3. Aufruf über den Skill-Namen, z. B. `/tba-seo-carousel-markup`.
+
+**Update:** Beim installierten Skill „Neue Version hochladen“ wählen und die neue `.skill`-Datei auswählen. Sie ersetzt alle Dateien des Skills. Nur die `SKILL.md` hochzuladen reicht nicht – dann fehlen die Dateien unter `references/`.
 
 ### Claude Code
 
