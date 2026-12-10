@@ -10,6 +10,7 @@ Skills liegen unter `skills/<skill-name>/`, jeweils mit `SKILL.md` und optional 
 - Keine Verweise auf interne Skills, Kunden, Personen, interne Tools oder Projektzahlen.
 - Jeder Skill bekommt `license: MIT` im Frontmatter und direkt unter dem Frontmatter von `SKILL.md` sowie oben in jeder weiteren Datei den Hinweis `<!-- Copyright (c) 2026 The Boutique Agency | https://www.the-boutique-agency.de/ | MIT License -->` (in Skripten als Code-Kommentar). Nie vor dem Frontmatter – `SKILL.md` muss mit `---` beginnen.
 - Jede Änderung an einem Skill bekommt einen Eintrag im `CHANGELOG.md` des Skills (SemVer) und die Version in der `README.md` wird angepasst.
+- Nach dem Merge einer neuen Skill-Version ein Release anlegen: Tag `<skill-name>-v<version>`, als Asset `<skill-name>.skill` (ZIP mit dem Skill-Ordner als oberster Ebene, ohne `.DS_Store`). Danach den Download-Link in der `README.md` auf das neue Release umstellen.
 - Keine Zugangsdaten, keine Rohdaten.
 
 ## Git-Workflow (für Claude Code)
